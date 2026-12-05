@@ -1,10 +1,19 @@
 # GeoSeg-PV
 
+[![Version](https://img.shields.io/badge/version-1.0-blue)](https://github.com/nikolukac/GeoSeg-PV/releases/tag/v1.0)
+[![License](https://img.shields.io/badge/license-GPL--3.0-lightgrey)](LICENSE)
+[![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)](requirements.txt)
+[![PyTorch](https://img.shields.io/badge/PyTorch-2.11-EE4C2C?logo=pytorch&logoColor=white)](https://pytorch.org)
+[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-models-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/nikolukac/GeoSeg-PV-models)
+
+[![DOI Applied Sciences 2025](https://img.shields.io/badge/DOI-10.3390%2Fapp15073598-blue)](https://doi.org/10.3390/app15073598)
+[![Dataset DOI](https://img.shields.io/badge/dataset-10.5281%2Fzenodo.24404853-blue)](https://doi.org/10.5281/zenodo.24404853)
+
+**Version 1.0**
+
 Detection of individual photovoltaic (PV) modules in very high resolution (VHR) satellite imagery.
 
-GeoSeg-PV is a fork of [GeoSeg](https://github.com/WangLibo1995/GeoSeg) by Libo Wang (its README is kept as [README_GeoSeg.md](README_GeoSeg.md)). It adds a binary PV module segmentation task to GeoSeg: the dataset loader, 20 configurations (10 networks, each with and without a Fine Optimization Module), released weights and tools for inference and evaluation. It is the reference implementation of the module detection in
-
-> N. Lukač, S. Seme, K. Sredenšek, G. Štumberger, D. Mongus, B. Žalik, M. Bizjak. **Detection and Optimization of Photovoltaic Arrays' Tilt Angles Using Remote Sensing Data.** *Applied Sciences* 15(7), 3598, 2025. https://doi.org/10.3390/app15073598
+GeoSeg-PV is a fork of [GeoSeg](https://github.com/WangLibo1995/GeoSeg) by Libo Wang (its README is kept as [README_GeoSeg.md](README_GeoSeg.md)). It adds a binary PV module segmentation task to GeoSeg: the dataset loader, 20 configurations (10 networks, each with and without a Fine Optimization Module), released weights and tools for inference and evaluation. It is the reference implementation of the module detection in the Applied Sciences 2025 paper (see [Citation](#citation)).
 
 ![PV modules detected by FT-UNetFormer + FOM (orange) on the 8 test tiles of split 0](example/output/overlay.png)
 
