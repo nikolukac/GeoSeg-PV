@@ -54,6 +54,7 @@ Tested with Python 3.11, PyTorch 2.11 (CUDA 12.6), timm 0.9.2, pytorch-lightning
 ## Detect PV modules in your images
 
 ```bash
+curl -L --create-dirs -o ftunetformer_fom/fold0.safetensors https://huggingface.co/nikolukac/GeoSeg-PV-models/resolve/main/ftunetformer_fom/fold0.safetensors
 python pv_inference.py -i image.tif -w ftunetformer_fom/fold0.safetensors -o output --prob
 ```
 
