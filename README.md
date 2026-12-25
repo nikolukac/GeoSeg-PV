@@ -135,6 +135,13 @@ It writes an error map per tile, [example/output/overview.png](example/output/ov
 
 If you use the code, the models or the ground truth, please cite:
 
+**APA**
+
+- Lukač, N., Seme, S., Sredenšek, K., Štumberger, G., Mongus, D., Žalik, B., & Bizjak, M. (2025). Detection and optimization of photovoltaic arrays' tilt angles using remote sensing data. *Applied Sciences*, *15*(7), Article 3598. https://doi.org/10.3390/app15073598
+- Lukač, N., Žlaus, D., Seme, S., Žalik, B., & Štumberger, G. (2013). Rating of roofs' surfaces regarding their solar potential and suitability for PV systems, based on LiDAR data. *Applied Energy*, *102*, 803–812. https://doi.org/10.1016/j.apenergy.2012.08.042
+
+**BibTeX**
+
 ```bibtex
 @article{lukac2025pv,
   author  = {Luka{\v{c}}, Niko and Seme, Sebastijan and Sreden{\v{s}}ek, Klemen and {\v{S}}tumberger, Gorazd and Mongus, Domen and {\v{Z}}alik, Borut and Bizjak, Marko},
