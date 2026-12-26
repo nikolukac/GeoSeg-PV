@@ -13,7 +13,7 @@
 
 Detection of individual photovoltaic (PV) modules in very high resolution (VHR) satellite imagery.
 
-Trained models on Hugging Face: [GeoSeg-PV-Models](https://huggingface.co/nikolukac/GeoSeg-PV-models)
+## **Trained models on Hugging Face: [GeoSeg-PV-Models](https://huggingface.co/nikolukac/GeoSeg-PV-models)**
 
 GeoSeg-PV is a fork of [GeoSeg](https://github.com/WangLibo1995/GeoSeg) by Libo Wang (its README is kept as [README_GeoSeg.md](README_GeoSeg.md)). It adds a binary PV module segmentation task to GeoSeg: the dataset loader, 20 configurations (10 networks, each with and without a Fine Optimization Module), released weights and tools for inference and evaluation. It is the reference implementation of the module detection in the Applied Sciences 2025 paper (see [Citation](#citation)).
 
